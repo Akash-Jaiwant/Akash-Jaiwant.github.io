@@ -1,58 +1,18 @@
-# Akash Jaiwant — Portfolio
+# Akash Jaiwant — Portfolio v2
 
-Responsive editorial-style professional portfolio built with plain HTML, CSS, and JavaScript.
+Responsive editorial-style portfolio built with plain HTML, CSS and JavaScript.
 
 ## Preview
-
-Open `index.html` in a browser to preview the website locally.
+Open `index.html` in a browser.
 
 ## Publish on GitHub Pages
+1. Create a public repository named `capprice1992.github.io` under `CapPrice1992`.
+2. Upload the **contents** of this folder so `index.html` is at repository root.
+3. Go to Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+4. Visit https://capprice1992.github.io/ after deployment.
 
-### 1. Repository
-
-Create a public repository under the GitHub username `Akash-Jaiwant`.
-
-Repository name:
-
-`Akash-Jaiwant.github.io`
-
-### 2. Upload Website Files
-
-Upload all the contents of the portfolio folder directly into the repository.
-
-Ensure that `index.html` is located in the repository root and not inside another folder.
-
-### 3. Enable GitHub Pages
-
-1. Open your GitHub repository.
-2. Navigate to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select branch: `main`.
-5. Select folder: `/(root)`.
-6. Click **Save**.
-
-### 4. Website URL
-
-After GitHub Pages successfully deploys your website, it will be available at:
-
-https://Akash-Jaiwant.github.io/
-
-Initial deployment may take a few minutes.
-
-## Before Publishing
-
-- Verify that your LinkedIn profile link is correct.
-- Confirm that your contact details and resume version are suitable for public viewing.
-- Review and validate all performance metrics before publishing.
-- Expand the selected work cards into detailed case studies as more project information becomes available.
-
-## Technology Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-## Hosting
-
-Hosted free using GitHub Pages.
+## Before publishing
+- Replace the generic LinkedIn link in `index.html` with your profile URL.
+- Confirm which contact details and résumé version should be public.
+- Confirm the metrics marked with an asterisk.
+- Work cards are starter themes and can be expanded into detailed case studies as you share more content.
