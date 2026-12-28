@@ -1,67 +1,58 @@
-Akash Jaiwant — Portfolio
+# Akash Jaiwant — Portfolio
 
-Responsive editorial-style professional portfolio built with HTML, CSS and JavaScript.
+Responsive editorial-style professional portfolio built with plain HTML, CSS, and JavaScript.
 
-Preview Locally
+## Preview
 
-Open index.html in your browser to preview the website on your computer.
+Open `index.html` in a browser to preview the website locally.
 
-Publish on GitHub Pages
+## Publish on GitHub Pages
 
-1. GitHub Repository
+### 1. Repository
 
-Create a public repository under the GitHub username Akash-Jaiwant.
+Create a public repository under the GitHub username `Akash-Jaiwant`.
 
-The repository name must be:
+Repository name:
 
-Akash-Jaiwant.github.io
+`Akash-Jaiwant.github.io`
 
-2. Upload Website Files
+### 2. Upload Website Files
 
 Upload all the contents of the portfolio folder directly into the repository.
 
-Make sure index.html is in the repository root, not inside another folder.
+Ensure that `index.html` is located in the repository root and not inside another folder.
 
-3. Enable GitHub Pages
+### 3. Enable GitHub Pages
 
-Open your repository on GitHub.
+1. Open your GitHub repository.
+2. Navigate to **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Select branch: `main`.
+5. Select folder: `/(root)`.
+6. Click **Save**.
 
-Go to Settings → Pages.
+### 4. Website URL
 
-Under Build and deployment, select Deploy from a branch.
-
-Select branch: main.
-
-Select folder: /(root).
-
-Click Save.
-
-4. Visit Your Website
-
-Once GitHub Pages finishes deploying, your portfolio will be available at:
+After GitHub Pages successfully deploys your website, it will be available at:
 
 https://Akash-Jaiwant.github.io/
 
 Initial deployment may take a few minutes.
 
-Before Publishing
+## Before Publishing
 
-Verify that your LinkedIn profile link is correct.
+- Verify that your LinkedIn profile link is correct.
+- Confirm that your contact details and resume version are suitable for public viewing.
+- Review and validate all performance metrics before publishing.
+- Expand the selected work cards into detailed case studies as more project information becomes available.
 
-Confirm that your contact details and résumé version are suitable for public viewing.
+## Technology Stack
 
-Review and validate all performance metrics before publishing.
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
 
-Expand the selected work cards into detailed case studies as more project information becomes available.
+## Hosting
 
-Technology
-
-HTML5
-
-CSS3
-
-JavaScript
-
-GitHub Pages
-
-This portfolio is hosted free using GitHub Pages.
+Hosted free using GitHub Pages.
